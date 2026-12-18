@@ -5,4 +5,4 @@ This repository contains my notebooks from the 2026 IQM QEC school.  They cover 
 - Day 2 studies several decoders, benchmarking their accuracy and runtime when applied to the surface code.  The standard tradeoff is speed vs accuracy.
 - Day 3 examines various hardware level considerations, including diagnosing the most prevalent sources of errors and several protocols to minimize them.
 
-Aside from my answers to questions, some commentary, and adding capture to install commands, these notebooks were written entirely by the school staff (Danny Bulmash, Niklas Steinman, and Florian Vigneau.  I have preserved relevant copyright statements in the notebooks.  Course resources that I haven't edited can be found at https://schools.iqmacademy.com/.  
+Aside from my answers to questions, some commentary, and adding capture to install commands, these notebooks were written entirely by the school staff (Danny Bulmash, Niklas Steinman, and Florian Vigneau).  I have preserved relevant copyright statements in the notebooks.  Course resources that I haven't edited can be found at https://schools.iqmacademy.com/.  
